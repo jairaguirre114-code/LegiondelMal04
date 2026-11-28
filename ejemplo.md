@@ -16,11 +16,11 @@ style acepta flat, flat-square, plastic, for-the-badge y social. logo toma cualq
 ## Badges dinámicos
 Leen datos reales del repositorio y se actualizan solos:
 
-![Workflow](https://img.shields.io/github/actions/workflow/status/jairaguirre114-code/legion-del-mal/ci.yml)
-![Release](https://img.shields.io/github/v/release/jairaguirre114-code/legion-del-mal)
-![Issues](https://img.shields.io/github/issues/jairaguirre114-code/legion-del-mal)
-![Último commit](https://img.shields.io/github/last-commit/jairaguirre114-code/legion-del-mal)
-![Licencia](https://img.shields.io/github/license/jairaguirre114-code/legion-del-mal)
+![Workflow](https://img.shields.io/github/actions/workflow/status/jairaguirre114-code/LegiondelMal04/ci.yml)
+![Release](https://img.shields.io/github/v/release/jairaguirre114-code/LegiondelMal04)
+![Issues](https://img.shields.io/github/issues/jairaguirre114-code/LegiondelMal04)
+![Último commit](https://img.shields.io/github/last-commit/jairaguirre114-code/LegiondelMal04)
+![Licencia](https://img.shields.io/github/license/jairaguirre114-code/LegiondelMal04)
 
 Un detalle práctico: GitHub cachea las imágenes a través de Camo, así que un badge dinámico puede tardar unos minutos en reflejar el cambio.
 
