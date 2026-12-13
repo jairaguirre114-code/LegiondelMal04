@@ -42,6 +42,16 @@ jobs:
       - name: Reconocimiento de Terreno
         run: |
             echo "Reconocimiento de Terreno"
+
+            mkdir -p reporte-agente
+            echo "Agente: ${{ github.actor }} | Commit: ${{ github.sha }}" > reporte-agente/reconocimiento.txt
+
+      - name: Despliegue de artefacto en GitHub
+        uses: actions/upload-artifact@v4
+        with:
+          name: reporte-reclutamiento
+          path: reporte-agente/
+          retention-days: 5
             
 
     
