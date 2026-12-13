@@ -21,5 +21,28 @@ jobs:
       - name: El Agente se presenta 
         run: echo "Hola soy Lex Luthor"
 
+      - name: Reporte de Identidad
+        run: |
+            echo "Reporte de Identidad"
+            echo "--------------------"
+            echo "Nombre clave ${{github.actor}}"
+            echo "Contexto Git Hub"
+            echo "Nombre clave ${{github.repository}}"
+            echo "Nombre clave ${{github.sha}}"
+            echo "Nombre clave ${{toJson(github)}}"
+
+      - name: Capacidades de Agente
+        run: |
+            echo "sistema Operativo"
+            uname -a
+            echo "Habilidades Tecnicas"
+            node --version
+            git --version
+            python --version
+      - name: Reconocimiento de Terreno
+        run: |
+            echo "Reconocimiento de Terreno"
+            ls/
+
     
       
