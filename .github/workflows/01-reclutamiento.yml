@@ -1,0 +1,25 @@
+
+#asiganción de nombre
+name: Reclutamiento de Agente
+
+#que accion va activar 
+on:
+  
+  push
+
+ 
+
+jobs:
+  
+  Reporte-Reclutamiento:
+    #sistema operativo
+    runs-on: ubuntu-latest
+
+    #pasos a realizar
+    steps:
+      
+      - name: El Agente se presenta 
+        run: echo "Hola soy Lex Luthor"
+
+    
+      
