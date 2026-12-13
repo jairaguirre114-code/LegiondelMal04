@@ -42,7 +42,7 @@ jobs:
       - name: Reconocimiento de Terreno
         run: |
             echo "Reconocimiento de Terreno"
-            ls/
+            
 
     
       
